@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>钉钉企业账号登录操作指引（电脑端）</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            padding: 20px 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e293b;
+            margin-bottom: 30px;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .step-list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px; /* 加大步骤间距，适配图片展示 */
+            margin-bottom: 40px; /* 与注意事项拉开间距 */
+        }
+
+        .step-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .step-number {
+            width: 36px;
+            height: 36px;
+            background-color: #2563eb;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-top: 5px; /* 与图片顶部对齐 */
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-title {
+            font-size: 18px;
+            color: #1e293b;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .step-desc {
+            font-size: 16px;
+            color: #475569;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .step-img {
+            width: 100%;
+            max-width: 480px; /* 限制图片最大宽度 */
+            height: auto; /* 自适应高度 */
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .highlight {
+            color: #2563eb;
+            font-weight: 600;
+            background-color: #eff6ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* 注意事项样式 */
+        .notice-section {
+            padding: 20px;
+            background-color: #fffbeb;
+            border: 1px solid #fbbf24;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .notice-title {
+            font-size: 18px;
+            color: #92400e;
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .notice-list {
+            list-style: none;
+            padding-left: 24px;
+        }
+
+        .notice-list li {
+            font-size: 16px;
+            color: #78350f;
+            line-height: 1.8;
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        .notice-list li::before {
+            content: "•";
+            color: #fbbf24;
+            font-weight: bold;
+            position: absolute;
+            left: -16px;
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 768px) {
+            .container {
+                margin: 0 15px;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .step-title {
+                font-size: 16px;
+            }
+
+            .step-desc {
+                font-size: 14px;
+            }
+
+            .step-img {
+                max-width: 100%; /* 移动端图片占满宽度 */
+            }
+
+            .notice-title {
+                font-size: 16px;
+            }
+
+            .notice-list li {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>钉钉企业账号登录操作指引（电脑端）</h1>
+        <div class="step-list">
+            <!-- 步骤1 -->
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <div class="step-title">选择企业账号登录</div>
+                    <div class="step-desc">在钉钉的「账号登录」页面，找到并点击页面下方的「企业账号」选项。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/9ab5d31a03e0405ba4d1b4dd665e017a.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=dNTLVIEIgt%2FFYBaPafGFsmg1eCM%3D" 
+                         alt="选择企业账号登录截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤2 -->
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <div class="step-title">输入公司代码</div>
+                    <div class="step-desc">在「企业账号登录」页面的输入框中填写公司代码 <span class="highlight">rockycore</span>，可勾选「记住组织代码」，然后点击「下一步」。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/b2f6240765fd44e2bb8d4ecbffdb75d5.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=UO2Zz3g%2BfODNHz3tJ%2BpEhBIQL5w%3D" 
+                         alt="输入公司代码截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤3 -->
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <div class="step-title">输入账号与初始密码</div>
+                    <div class="step-desc">进入融卡科技企业登录页后，账号框填写邮箱前缀 <span class="highlight">yuanzl</span>，密码框填写默认密码 <span class="highlight">A12a34b56c</span>，点击「登录」。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/671c70a5bac442898afc1739a50c4dae.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=4gfXjSruH24uQwsfSreE9lpDaKw%3D" 
+                         alt="输入账号与初始密码截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤4 -->
+            <div class="step-item">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <div class="step-title">同意协议并确认</div>
+                    <div class="step-desc">在「欢迎使用企业账号」页面，勾选「我已阅读并同意以上须知及服务协议、隐私政策、企业账号使用须知」复选框，然后点击「确定」。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/8d5448aa03524d1989fa28079e2d5e9c.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=JDDd%2BMxFqE0Y0b%2B8NA55Ay8Mwp4%3D" 
+                         alt="同意协议并确认截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤5 -->
+            <div class="step-item">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <div class="step-title">设置新密码</div>
+                    <div class="step-desc">按照提示设置新密码（要求：最少8位，需包含字母、数字、符号的组合），设置完成后点击「确定」。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/38f806021ea644e0af2761416110389f.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=6%2ByZYDlmxR8mtm%2BEJAarftny7Fo%3D" 
+                         alt="设置新密码截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤6 -->
+            <div class="step-item">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                    <div class="step-title">绑定手机号码</div>
+                    <div class="step-desc">在绑定页面输入需要关联的手机号码，点击「下一步」。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/89b76a00679e411eb1084025a692f32b.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=8lJK6EaMrg0I08RjGsPuMz3A9TQ%3D" 
+                         alt="绑定手机号码截图" class="step-img">
+                </div>
+            </div>
+
+            <!-- 步骤7 -->
+            <div class="step-item">
+                <div class="step-number">7</div>
+                <div class="step-content">
+                    <div class="step-title">输入验证码完成验证</div>
+                    <div class="step-desc">在「验证手机号码」页面，输入手机收到的验证码，完成验证即可完成登录。</div>
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/5f026d14c89f40caa905541c47366276.png~tplv-a9rns2rl98-image.png?rcl=202512191003235E462922EE645C31CD81&rk3s=8e244e95&rrcfp=dafada99&x-expires=2082333803&x-signature=H%2FiBlg%2F19zcfJ5F2J5vYquzHo5o%3D" 
+                         alt="输入验证码完成验证截图" class="step-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- 注意事项模块 -->
+        <div class="notice-section">
+            <div class="notice-title">
+                <span>⚠️</span>
+                <span>注意事项</span>
+            </div>
+            <ul class="notice-list">
+                <li>初始密码仅可使用一次，登录后必须修改为自定义密码；</li>
+                <li>绑定的手机号需为本人常用号码，用于后续账号安全验证；</li>
+                <li>若忘记组织代码或账号信息，可联系信息安全部获取。</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
